@@ -46,7 +46,7 @@ which is swapped out prior to templates being created to enable this pattern:
 ```yaml
 ecr:
   images:
-    placeholder:
+    build:
       path: .
       alias: build_${sls:instanceId}
 ```
