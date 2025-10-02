@@ -1,4 +1,4 @@
-# Serverless ECR Login
+# Serverless ECR Aliases
 
 [![Build Status](https://img.shields.io/github/actions/workflow/status/whitfin/serverless-ecr-aliases/ci.yml?branch=main)](https://github.com/whitfin/serverless-ecr-aliases/actions) [![Published Version](https://img.shields.io/npm/v/serverless-ecr-aliases.svg)](https://npmjs.com/package/serverless-ecr-aliases) [![Published Downloads](https://img.shields.io/npm/dt/serverless-ecr-aliases)](https://npmjs.com/package/serverless-ecr-aliases)
 
